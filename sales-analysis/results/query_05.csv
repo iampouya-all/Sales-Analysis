@@ -1,0 +1,4 @@
+discount_group,rows_count,profit
+1) no discount,4798,320988.0
+2) up to 20%,3803,100785.0
+3) over 20%,1393,-135376.0
